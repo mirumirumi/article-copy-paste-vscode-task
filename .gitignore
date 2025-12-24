@@ -1,0 +1,41 @@
+# My strandard files
+!*.gpg
+*.md
+!README.md
+!memo.md
+secrets.ts
+
+# AI
+!AGENTS.md
+!CLAUDE.md
+!opencode.md
+.opencode
+
+# ----------------------------------- #
+
+# Common files
+.DS_Store
+node_modules
+/dist
+coverage/
+.log
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor directories and files
+.idea
+.vscode
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Firebase
+.firebase
+*-debug.log
+.runtimeconfig.json
